@@ -2,6 +2,8 @@
 
 Trashsorter 3000 is a browser-based garbage classification demo. It uses a webcam and an image-classification model hosted on Teachable Machine to identify items presented to the camera.
 
+Created in collaboration with [Matthew Buzzetti](https://github.com/MatthewBuzzetti).
+
 ## Run locally
 
 1. Make sure Python is installed.
